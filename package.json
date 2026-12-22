@@ -1,0 +1,17 @@
+{
+  "name": "amp-rtk",
+  "version": "0.1.0",
+  "description": "RTK plugin for Amp: runs shell commands through rtk so their output is compressed",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@ampcode/plugin": "^0.0.0-20261222001122-g1b25792",
+    "@types/bun": "^1.5.0",
+    "typescript": "^7.1.2"
+  }
+}
